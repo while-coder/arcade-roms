@@ -1,6 +1,6 @@
 {
   "source": "https://archive.org/details/fba2012_cps123neogeo",
-  "updated_at": "2026-10-27",
+  "updated_at": "2026-12-30",
   "core": "fbalpha2012",
   "romset": "FBA 0.2.97.29",
   "source_ref": "77167cea72e808384c136c8c163a6b4975ce7a84",
@@ -10,6 +10,7 @@
     {
       "name": "2020 Super Baseball (set 1)",
       "genre": "体育",
+      "subgenre": "棒球",
       "publisher": "SNK / Pallas",
       "tags": [
         "NEOGEO"
@@ -30,7 +31,8 @@
     },
     {
       "name": "3 Count Bout / Fire Suplex (NGM-043)(NGH-043)",
-      "genre": "格斗",
+      "genre": "体育",
+      "subgenre": "摔角",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -51,7 +53,8 @@
     },
     {
       "name": "Alpha Mission II / ASO II - Last Guardian (NGM-007)(NGH-007)",
-      "genre": "纵版射击",
+      "genre": "射击",
+      "subgenre": "纵版射击",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -72,7 +75,8 @@
     },
     {
       "name": "Andro Dunos (NGM-049)(NGH-049)",
-      "genre": "横版射击",
+      "genre": "射击",
+      "subgenre": "横版射击",
       "publisher": "Visco",
       "tags": [
         "NEOGEO"
@@ -94,6 +98,7 @@
     {
       "name": "Aggressors of Dark Kombat / Tsuukai GANGAN Koushinkyoku (ADM-008)(ADH-008)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "ADK / SNK",
       "tags": [
         "NEOGEO"
@@ -115,6 +120,7 @@
     {
       "name": "Art of Fighting / Ryuuko no Ken (NGM-044)(NGH-044)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -136,6 +142,7 @@
     {
       "name": "Art of Fighting 2 / Ryuuko no Ken 2 (NGM-056)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -157,6 +164,7 @@
     {
       "name": "Art of Fighting 3 - The Path of the Warrior / Art of Fighting - Ryuuko no Ken Gaiden",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -177,7 +185,8 @@
     },
     {
       "name": "Bakatonosama Mahjong Manyuuki (MOM-002)(MOH-002)",
-      "genre": "街机",
+      "genre": "棋牌",
+      "subgenre": "麻将",
       "publisher": "Monolith Corp.",
       "tags": [
         "NEOGEO"
@@ -198,7 +207,7 @@
     },
     {
       "name": "Bang Bead",
-      "genre": "街机",
+      "genre": "体育",
       "publisher": "Visco",
       "tags": [
         "NEOGEO"
@@ -219,7 +228,8 @@
     },
     {
       "name": "Blue's Journey / Raguy (ALM-001)(ALH-001)",
-      "genre": "平台动作",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "publisher": "Alpha Denshi Co.",
       "tags": [
         "NEOGEO"
@@ -240,7 +250,8 @@
     },
     {
       "name": "Blazing Star",
-      "genre": "横版射击",
+      "genre": "射击",
+      "subgenre": "横版射击",
       "publisher": "Yumekobo",
       "tags": [
         "NEOGEO"
@@ -262,6 +273,7 @@
     {
       "name": "Breakers",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Visco",
       "tags": [
         "NEOGEO"
@@ -283,6 +295,7 @@
     {
       "name": "Breakers Revenge",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Visco",
       "tags": [
         "NEOGEO"
@@ -304,6 +317,7 @@
     {
       "name": "Baseball Stars Professional (NGM-002)",
       "genre": "体育",
+      "subgenre": "棒球",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -324,7 +338,8 @@
     },
     {
       "name": "Burning Fight (NGM-018)(NGH-018)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -345,7 +360,8 @@
     },
     {
       "name": "Codename - Blut Engel (2006-01-19)",
-      "genre": "纵版射击",
+      "genre": "射击",
+      "subgenre": "纵版射击",
       "publisher": "blastar@gmx.net",
       "tags": [
         "NEOGEO"
@@ -387,7 +403,7 @@
     },
     {
       "name": "Crossed Swords (ALM-002)(ALH-002)",
-      "genre": "其他",
+      "genre": "动作",
       "publisher": "Alpha Denshi Co.",
       "tags": [
         "NEOGEO"
@@ -408,7 +424,8 @@
     },
     {
       "name": "Captain Tomaday",
-      "genre": "纵版射击",
+      "genre": "射击",
+      "subgenre": "纵版射击",
       "publisher": "Visco",
       "tags": [
         "NEOGEO"
@@ -429,7 +446,8 @@
     },
     {
       "name": "Cyber-Lip (NGM-010)",
-      "genre": "平台动作",
+      "genre": "射击",
+      "subgenre": "跑枪射击",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -450,7 +468,8 @@
     },
     {
       "name": "Digger Man",
-      "genre": "迷宫",
+      "genre": "动作",
+      "subgenre": "迷宫动作",
       "publisher": "Kyle Hodgetts",
       "tags": [
         "NEOGEO"
@@ -472,6 +491,7 @@
     {
       "name": "Double Dragon (Neo-Geo)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Technos",
       "tags": [
         "NEOGEO"
@@ -492,7 +512,8 @@
     },
     {
       "name": "Eight Man (NGM-025)(NGH-025)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "SNK / Pallas",
       "tags": [
         "NEOGEO"
@@ -514,6 +535,7 @@
     {
       "name": "Fatal Fury Special / Garou Densetsu Special (set 1)(NGM-058)(NGH-058)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -535,6 +557,7 @@
     {
       "name": "Fatal Fury - King of Fighters / Garou Densetsu - shukumei no tatakai (NGM-033)(NGH-033)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -556,6 +579,7 @@
     {
       "name": "Fatal Fury 2 / Garou Densetsu 2 - arata-naru tatakai (NGM-047)(NGH-047)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -577,6 +601,7 @@
     {
       "name": "Fatal Fury 3 - Road to the Final Victory / Garou Densetsu 3 - haruka-naru tatakai (NGM-069)(NGH-069)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -598,6 +623,7 @@
     {
       "name": "Football Frenzy (NGM-034)(NGH-034)",
       "genre": "体育",
+      "subgenre": "橄榄球",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -618,7 +644,8 @@
     },
     {
       "name": "Fight Fever (set 1)",
-      "genre": "动作过关",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Viccom",
       "tags": [
         "NEOGEO"
@@ -639,7 +666,7 @@
     },
     {
       "name": "Battle Flip Shot",
-      "genre": "街机",
+      "genre": "体育",
       "publisher": "Visco",
       "tags": [
         "NEOGEO"
@@ -660,7 +687,8 @@
     },
     {
       "name": "Idol Mahjong - final romance 2 (CD to MVS Conversion)",
-      "genre": "街机",
+      "genre": "棋牌",
+      "subgenre": "麻将",
       "publisher": "hack",
       "tags": [
         "NEOGEO"
@@ -682,6 +710,7 @@
     {
       "name": "Galaxy Fight - Universal Warriors",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Sunsoft",
       "tags": [
         "NEOGEO"
@@ -702,7 +731,8 @@
     },
     {
       "name": "Ganryu / Musashi Ganryuki",
-      "genre": "平台动作",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "publisher": "Visco",
       "tags": [
         "NEOGEO",
@@ -725,6 +755,7 @@
     {
       "name": "Garou - Mark of the Wolves (NGM-2530)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -746,6 +777,7 @@
     {
       "name": "Goal! Goal! Goal!",
       "genre": "体育",
+      "subgenre": "足球",
       "publisher": "Visco",
       "tags": [
         "NEOGEO"
@@ -767,6 +799,7 @@
     {
       "name": "Voltage Fighter - Gowcaizer / Choujin Gakuen Gowcaizer",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Technos",
       "tags": [
         "NEOGEO"
@@ -787,7 +820,8 @@
     },
     {
       "name": "Ghost Pilots (NGM-020)(NGH-020)",
-      "genre": "纵版射击",
+      "genre": "射击",
+      "subgenre": "纵版射击",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -829,7 +863,8 @@
     },
     {
       "name": "Choutetsu Brikin'ger - Iron clad (Prototype)",
-      "genre": "横版射击",
+      "genre": "射击",
+      "subgenre": "横版射击",
       "publisher": "Saurus",
       "tags": [
         "NEOGEO"
@@ -850,7 +885,7 @@
     },
     {
       "name": "The Irritating Maze / Ultra Denryu Iraira Bou",
-      "genre": "其他",
+      "genre": "益智",
       "publisher": "SNK / Saurus",
       "tags": [
         "NEOGEO"
@@ -871,7 +906,8 @@
     },
     {
       "name": "Jyanshin Densetsu - Quest of Jongmaster",
-      "genre": "街机",
+      "genre": "棋牌",
+      "subgenre": "麻将",
       "publisher": "Aicom",
       "tags": [
         "NEOGEO"
@@ -892,7 +928,8 @@
     },
     {
       "name": "Jockey Grand Prix (set 1)",
-      "genre": "其他",
+      "genre": "体育",
+      "subgenre": "赛马",
       "publisher": "Sun Amusement / BrezzaSoft",
       "tags": [
         "NEOGEO"
@@ -935,6 +972,7 @@
     {
       "name": "Far East of Eden - Kabuki Klash / Tengai Makyou - Shin Den",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Hudson",
       "tags": [
         "NEOGEO"
@@ -956,6 +994,7 @@
     {
       "name": "Karnov's Revenge / Fighter's History Dynamite",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Data East Corporation",
       "tags": [
         "NEOGEO"
@@ -977,6 +1016,7 @@
     {
       "name": "Kizuna Encounter - Super Tag Battle / Fu'un Super Tag Battle",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -998,6 +1038,7 @@
     {
       "name": "The King of Fighters 2000 (NGM-2570) (NGH-2570)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -1019,6 +1060,7 @@
     {
       "name": "The King of Fighters 2001 (NGM-262?)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK / Eolith",
       "tags": [
         "NEOGEO"
@@ -1040,6 +1082,7 @@
     {
       "name": "The King of Fighters 2002 (NGM-2650)(NGH-2650)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Eolith / Playmore",
       "tags": [
         "NEOGEO"
@@ -1061,6 +1104,7 @@
     {
       "name": "The King of Fighters 2003 (NGM-2710)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK Playmore",
       "tags": [
         "NEOGEO"
@@ -1082,6 +1126,7 @@
     {
       "name": "The King of Fighters '94 (NGM-055)(NGH-055)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -1103,6 +1148,7 @@
     {
       "name": "The King of Fighters '95 (NGM-084)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -1124,6 +1170,7 @@
     {
       "name": "The King of Fighters '96 (NGM-214)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -1145,6 +1192,7 @@
     {
       "name": "The King of Fighters '97 (NGM-2320)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -1166,6 +1214,7 @@
     {
       "name": "The King of Fighters '98 - The Slugfest / King of Fighters '98 - dream match never ends (NGM-2420)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -1187,6 +1236,7 @@
     {
       "name": "The King of Fighters '99 - Millennium Battle (NGM-2510)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -1208,6 +1258,7 @@
     {
       "name": "King of the Monsters (set 1)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -1229,6 +1280,7 @@
     {
       "name": "King of the Monsters 2 - The Next Thing (NGM-039)(NGH-039)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -1250,6 +1302,7 @@
     {
       "name": "The Last Blade / Bakumatsu Roman - Gekka no Kenshi (NGM-2340)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -1271,6 +1324,7 @@
     {
       "name": "The Last Blade 2 / Bakumatsu Roman - Dai Ni Maku Gekka no Kenshi (NGM-2430)(NGH-2430)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -1292,6 +1346,7 @@
     {
       "name": "League Bowling (NGM-019)(NGH-019)",
       "genre": "体育",
+      "subgenre": "保龄球",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -1312,7 +1367,8 @@
     },
     {
       "name": "Legend of Success Joe / Ashitano Joe Densetsu",
-      "genre": "动作过关",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -1354,7 +1410,8 @@
     },
     {
       "name": "Last Resort",
-      "genre": "横版射击",
+      "genre": "射击",
+      "subgenre": "横版射击",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -1375,7 +1432,8 @@
     },
     {
       "name": "Jonas Indiana and the Lost Temple of RA (20050717)",
-      "genre": "平台动作",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "publisher": "blastar@gmx.net",
       "tags": [
         "NEOGEO"
@@ -1438,7 +1496,8 @@
     },
     {
       "name": "Magician Lord (NGM-005)",
-      "genre": "平台动作",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "publisher": "Alpha Denshi Co.",
       "tags": [
         "NEOGEO"
@@ -1459,7 +1518,8 @@
     },
     {
       "name": "Mahjong Kyo Retsuden (NGM-004)(NGH-004)",
-      "genre": "街机",
+      "genre": "棋牌",
+      "subgenre": "麻将",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -1480,7 +1540,8 @@
     },
     {
       "name": "Chibi Marukochan Deluxe Quiz",
-      "genre": "街机",
+      "genre": "休闲",
+      "subgenre": "问答",
       "publisher": "Takara",
       "tags": [
         "NEOGEO"
@@ -1502,6 +1563,7 @@
     {
       "name": "Matrimelee / Shin Gouketsuji Ichizoku Toukon (NGM-2660) (NGH-2660)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Noise Factory / Atlus",
       "tags": [
         "NEOGEO"
@@ -1543,7 +1605,8 @@
     },
     {
       "name": "Minasanno Okagesamadesu! Daisugorokutaikai (MOM-001)(MOH-001)",
-      "genre": "街机",
+      "genre": "棋牌",
+      "subgenre": "麻将",
       "publisher": "Monolith Corp.",
       "tags": [
         "NEOGEO"
@@ -1564,7 +1627,8 @@
     },
     {
       "name": "Syougi No Tatsujin - Master of Syougi",
-      "genre": "益智",
+      "genre": "棋牌",
+      "subgenre": "棋类",
       "publisher": "ADK / SNK",
       "tags": [
         "NEOGEO"
@@ -1585,7 +1649,8 @@
     },
     {
       "name": "Metal Slug - Super Vehicle-001",
-      "genre": "平台动作",
+      "genre": "射击",
+      "subgenre": "跑枪射击",
       "publisher": "Nazca",
       "tags": [
         "NEOGEO"
@@ -1606,7 +1671,8 @@
     },
     {
       "name": "Metal Slug 2 - Super Vehicle-001/II (NGM-2410) (NGH-2410)",
-      "genre": "平台动作",
+      "genre": "射击",
+      "subgenre": "跑枪射击",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -1627,7 +1693,8 @@
     },
     {
       "name": "Metal Slug 3 (NGM-2560)",
-      "genre": "平台动作",
+      "genre": "射击",
+      "subgenre": "跑枪射击",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -1648,7 +1715,8 @@
     },
     {
       "name": "Metal Slug 4 (NGM-2630)",
-      "genre": "平台动作",
+      "genre": "射击",
+      "subgenre": "跑枪射击",
       "publisher": "Mega",
       "tags": [
         "NEOGEO"
@@ -1669,7 +1737,8 @@
     },
     {
       "name": "Metal Slug 5 (NGM-2680)",
-      "genre": "平台动作",
+      "genre": "射击",
+      "subgenre": "跑枪射击",
       "publisher": "SNK Playmore",
       "tags": [
         "NEOGEO"
@@ -1690,7 +1759,8 @@
     },
     {
       "name": "Metal Slug X - Super Vehicle-001 (NGM-2500)(NGH-2500)",
-      "genre": "平台动作",
+      "genre": "射击",
+      "subgenre": "跑枪射击",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -1711,7 +1781,8 @@
     },
     {
       "name": "Mutation Nation (NGM-014)(NGH-014)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -1732,7 +1803,8 @@
     },
     {
       "name": "NAM-1975 (NGM-001)(NGH-001)",
-      "genre": "其他",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -1753,7 +1825,8 @@
     },
     {
       "name": "Ninja Combat (NGM-009)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Alpha Denshi Co.",
       "tags": [
         "NEOGEO"
@@ -1774,7 +1847,8 @@
     },
     {
       "name": "Ninja Commando",
-      "genre": "纵版射击",
+      "genre": "射击",
+      "subgenre": "俯视射击",
       "publisher": "Alpha Denshi Co.",
       "tags": [
         "NEOGEO"
@@ -1795,7 +1869,8 @@
     },
     {
       "name": "Neo Bomberman",
-      "genre": "迷宫",
+      "genre": "动作",
+      "subgenre": "迷宫动作",
       "publisher": "Hudson",
       "tags": [
         "NEOGEO"
@@ -1817,6 +1892,7 @@
     {
       "name": "Neo-Geo Cup '98 - The Road to the Victory",
       "genre": "体育",
+      "subgenre": "足球",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -1858,7 +1934,8 @@
     },
     {
       "name": "Neo Mr. Do!",
-      "genre": "迷宫",
+      "genre": "动作",
+      "subgenre": "迷宫动作",
       "publisher": "Visco",
       "tags": [
         "NEOGEO"
@@ -1879,7 +1956,7 @@
     },
     {
       "name": "Neo Pong (ver 1.1)",
-      "genre": "街机",
+      "genre": "体育",
       "publisher": "Neo Dev Corporation",
       "tags": [
         "NEOGEO"
@@ -1900,7 +1977,8 @@
     },
     {
       "name": "Frog Feast (Neo Geo)",
-      "genre": "其他",
+      "genre": "动作",
+      "subgenre": "敏捷动作",
       "publisher": "Rastersoft",
       "tags": [
         "NEOGEO"
@@ -1922,6 +2000,7 @@
     {
       "name": "Ninja Master's - haoh-ninpo-cho",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "ADK / SNK",
       "tags": [
         "NEOGEO"
@@ -1942,7 +2021,8 @@
     },
     {
       "name": "Nightmare in the Dark",
-      "genre": "平台动作",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "publisher": "Eleven / Gavaking",
       "tags": [
         "NEOGEO"
@@ -2048,6 +2128,7 @@
     {
       "name": "Pleasure Goal / Futsal - 5 on 5 Mini Soccer (NGM-219)",
       "genre": "体育",
+      "subgenre": "足球",
       "publisher": "Saurus",
       "tags": [
         "NEOGEO"
@@ -2089,7 +2170,7 @@
     },
     {
       "name": "Poker Night",
-      "genre": "街机",
+      "genre": "动作",
       "publisher": "Jeff Kurtz",
       "tags": [
         "NEOGEO"
@@ -2111,6 +2192,7 @@
     {
       "name": "Pop 'n Bounce / Gapporin",
       "genre": "益智",
+      "subgenre": "打砖块",
       "publisher": "Video System Co.",
       "tags": [
         "NEOGEO"
@@ -2131,7 +2213,8 @@
     },
     {
       "name": "Prehistoric Isle 2",
-      "genre": "横版射击",
+      "genre": "射击",
+      "subgenre": "横版射击",
       "publisher": "Yumekobo",
       "tags": [
         "NEOGEO"
@@ -2153,6 +2236,7 @@
     {
       "name": "Power Spikes II (NGM-068)",
       "genre": "体育",
+      "subgenre": "排球",
       "publisher": "Video System Co.",
       "tags": [
         "NEOGEO"
@@ -2173,7 +2257,8 @@
     },
     {
       "name": "Pulstar",
-      "genre": "横版射击",
+      "genre": "射击",
+      "subgenre": "横版射击",
       "publisher": "Aicom",
       "tags": [
         "NEOGEO"
@@ -2215,7 +2300,8 @@
     },
     {
       "name": "Quiz Daisousa Sen - The Last Count Down (NGM-023)(NGH-023)",
-      "genre": "街机",
+      "genre": "休闲",
+      "subgenre": "问答",
       "publisher": "SNK",
       "tags": [
         "NEOGEO",
@@ -2237,7 +2323,8 @@
     },
     {
       "name": "Quiz King of Fighters (SAM-080)(SAH-080)",
-      "genre": "街机",
+      "genre": "休闲",
+      "subgenre": "问答",
       "publisher": "Saurus",
       "tags": [
         "NEOGEO"
@@ -2259,6 +2346,7 @@
     {
       "name": "Ragnagard / Shin-Oh-Ken",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Saurus",
       "tags": [
         "NEOGEO"
@@ -2280,6 +2368,7 @@
     {
       "name": "Real Bout Fatal Fury / Real Bout Garou Densetsu (NGM-095)(NGH-095)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -2301,6 +2390,7 @@
     {
       "name": "Real Bout Fatal Fury 2 - The Newcomers / Real Bout Garou Densetsu 2 - the newcomers (NGM-2400)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -2322,6 +2412,7 @@
     {
       "name": "Real Bout Fatal Fury Special / Real Bout Garou Densetsu Special",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -2364,6 +2455,7 @@
     {
       "name": "Rage of the Dragons (NGM-264?)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Evoga / Playmore",
       "tags": [
         "NEOGEO"
@@ -2384,7 +2476,8 @@
     },
     {
       "name": "Strikers 1945 Plus",
-      "genre": "纵版射击",
+      "genre": "射击",
+      "subgenre": "纵版射击",
       "publisher": "Psikyo",
       "tags": [
         "NEOGEO"
@@ -2406,6 +2499,7 @@
     {
       "name": "Samurai Shodown V Special / Samurai Spirits Zero Special (NGM-2720)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Yuki Enterprise / SNK Playmore",
       "tags": [
         "NEOGEO"
@@ -2427,6 +2521,7 @@
     {
       "name": "Samurai Shodown / Samurai Spirits (NGM-045)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -2448,6 +2543,7 @@
     {
       "name": "Samurai Shodown II / Shin Samurai Spirits - Haohmaru jigokuhen (NGM-063)(NGH-063)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -2469,6 +2565,7 @@
     {
       "name": "Samurai Shodown III / Samurai Spirits - Zankurou Musouken (NGM-087)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -2490,6 +2587,7 @@
     {
       "name": "Samurai Shodown IV - Amakusa's Revenge / Samurai Spirits - Amakusa Kourin (NGM-222)(NGH-222)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO",
@@ -2512,6 +2610,7 @@
     {
       "name": "Samurai Shodown V / Samurai Spirits Zero (NGM-2700)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Yuki Enterprise / SNK Playmore",
       "tags": [
         "NEOGEO"
@@ -2533,6 +2632,7 @@
     {
       "name": "Savage Reign / Fu'un Mokushiroku - kakutou sousei",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -2574,7 +2674,8 @@
     },
     {
       "name": "Sengoku / Sengoku Denshou (NGM-017)(NGH-017)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -2595,7 +2696,8 @@
     },
     {
       "name": "Sengoku 2 / Sengoku Denshou 2",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -2616,7 +2718,8 @@
     },
     {
       "name": "Sengoku 3 / Sengoku Densho 2001",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "SNK / Noise Factory",
       "tags": [
         "NEOGEO"
@@ -2637,7 +2740,8 @@
     },
     {
       "name": "Shock Troopers - 2nd Squad",
-      "genre": "纵版射击",
+      "genre": "射击",
+      "subgenre": "俯视射击",
       "publisher": "Saurus",
       "tags": [
         "NEOGEO"
@@ -2658,7 +2762,8 @@
     },
     {
       "name": "Shock Troopers (set 1)",
-      "genre": "纵版射击",
+      "genre": "射击",
+      "subgenre": "俯视射击",
       "publisher": "Saurus",
       "tags": [
         "NEOGEO"
@@ -2680,6 +2785,7 @@
     {
       "name": "Soccer Brawl (NGM-031)",
       "genre": "体育",
+      "subgenre": "足球",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -2700,7 +2806,8 @@
     },
     {
       "name": "Aero Fighters 2 / Sonic Wings 2",
-      "genre": "纵版射击",
+      "genre": "射击",
+      "subgenre": "纵版射击",
       "publisher": "Video System Co.",
       "tags": [
         "NEOGEO"
@@ -2721,7 +2828,8 @@
     },
     {
       "name": "Aero Fighters 3 / Sonic Wings 3",
-      "genre": "纵版射击",
+      "genre": "射击",
+      "subgenre": "纵版射击",
       "publisher": "Video System Co.",
       "tags": [
         "NEOGEO"
@@ -2742,7 +2850,8 @@
     },
     {
       "name": "Spin Master / Miracle Adventure",
-      "genre": "平台动作",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "publisher": "Data East Corporation",
       "tags": [
         "NEOGEO"
@@ -2764,6 +2873,7 @@
     {
       "name": "Super Sidekicks / Tokuten Ou",
       "genre": "体育",
+      "subgenre": "足球",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -2785,6 +2895,7 @@
     {
       "name": "Super Sidekicks 2 - The World Championship / Tokuten Ou 2 - real fight football (NGM-061)(NGH-061)",
       "genre": "体育",
+      "subgenre": "足球",
       "publisher": "SNK",
       "tags": [
         "NEOGEO",
@@ -2807,6 +2918,7 @@
     {
       "name": "Super Sidekicks 3 - The Next Glory / Tokuten Ou 3 - eikou e no michi",
       "genre": "体育",
+      "subgenre": "足球",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -2828,6 +2940,7 @@
     {
       "name": "The Ultimate 11 - The SNK Football Championship / Tokuten Ou - Honoo no Libero",
       "genre": "体育",
+      "subgenre": "足球",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -2848,7 +2961,8 @@
     },
     {
       "name": "Stakes Winner / Stakes Winner - GI kinzen seiha e no michi",
-      "genre": "其他",
+      "genre": "体育",
+      "subgenre": "赛马",
       "publisher": "Saurus",
       "tags": [
         "NEOGEO"
@@ -2869,7 +2983,8 @@
     },
     {
       "name": "Stakes Winner 2",
-      "genre": "其他",
+      "genre": "体育",
+      "subgenre": "赛马",
       "publisher": "Saurus",
       "tags": [
         "NEOGEO"
@@ -2891,6 +3006,7 @@
     {
       "name": "Street Hoop / Street Slam / Dunk Dream (DEM-004) (DEH-004)",
       "genre": "体育",
+      "subgenre": "篮球",
       "publisher": "Data East Corporation",
       "tags": [
         "NEOGEO"
@@ -2911,7 +3027,7 @@
     },
     {
       "name": "The Super Spy (NGM-011)(NGH-011)",
-      "genre": "其他",
+      "genre": "动作",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -2933,6 +3049,7 @@
     {
       "name": "SNK vs. Capcom - SVC Chaos (NGM-2690)(NGH-2690)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK Playmore",
       "tags": [
         "NEOGEO"
@@ -2954,6 +3071,7 @@
     {
       "name": "SNK vs. Capcom - SVC Chaos (JAMMA PCB, set 1)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "SNK Playmore",
       "tags": [
         "NEOGEO"
@@ -2972,7 +3090,8 @@
     },
     {
       "name": "Top Hunter - Roddy & Cathy (NGM-046)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -2994,6 +3113,7 @@
     {
       "name": "Top Player's Golf (NGM-003)(NGH-003)",
       "genre": "体育",
+      "subgenre": "高尔夫",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"
@@ -3036,6 +3156,7 @@
     {
       "name": "Neo Turf Masters / Big Tournament Golf",
       "genre": "体育",
+      "subgenre": "高尔夫",
       "publisher": "Nazca",
       "tags": [
         "NEOGEO"
@@ -3056,7 +3177,8 @@
     },
     {
       "name": "Twinkle Star Sprites",
-      "genre": "纵版射击",
+      "genre": "射击",
+      "subgenre": "纵版射击",
       "publisher": "ADK",
       "tags": [
         "NEOGEO"
@@ -3078,6 +3200,7 @@
     {
       "name": "Tecmo World Soccer '96",
       "genre": "体育",
+      "subgenre": "足球",
       "publisher": "Tecmo",
       "tags": [
         "NEOGEO",
@@ -3120,7 +3243,8 @@
     },
     {
       "name": "V-Liner (set 1)",
-      "genre": "街机",
+      "genre": "休闲",
+      "subgenre": "机会游戏",
       "publisher": "Dyna / BreezaSoft",
       "tags": [
         "NEOGEO"
@@ -3142,6 +3266,7 @@
     {
       "name": "Waku Waku 7",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Sunsoft",
       "tags": [
         "NEOGEO"
@@ -3163,6 +3288,7 @@
     {
       "name": "World Heroes (ALM-005)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Alpha Denshi Co.",
       "tags": [
         "NEOGEO",
@@ -3185,6 +3311,7 @@
     {
       "name": "World Heroes 2 (ALM-006)(ALH-006)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "ADK",
       "tags": [
         "NEOGEO",
@@ -3207,6 +3334,7 @@
     {
       "name": "World Heroes 2 Jet (ADM-007)(ADH-007)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "ADK / SNK",
       "tags": [
         "NEOGEO",
@@ -3229,6 +3357,7 @@
     {
       "name": "World Heroes Perfect",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "ADK / SNK",
       "tags": [
         "NEOGEO",
@@ -3271,7 +3400,8 @@
     },
     {
       "name": "Zed Blade / Operation Ragnarok",
-      "genre": "横版射击",
+      "genre": "射击",
+      "subgenre": "横版射击",
       "publisher": "NMK",
       "tags": [
         "NEOGEO"
@@ -3314,7 +3444,8 @@
     },
     {
       "name": "Zupapa!",
-      "genre": "平台动作",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "publisher": "SNK",
       "tags": [
         "NEOGEO"

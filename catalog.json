@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-11-13",
+  "updated_at": "2026-12-30",
   "rom_url_base": "https://raw.githubusercontent.com/while-coder/arcade-roms/main/roms/",
   "games": [
     {
       "name": "1941 - 反击战 (900227 World)",
-      "genre": "纵版射击",
+      "genre": "射击",
+      "subgenre": "纵版射击",
       "publisher": "Capcom",
       "tags": [
         "CPS1",
@@ -24,7 +25,8 @@
     },
     {
       "name": "1944 - 征服世界 (000620 USA)",
-      "genre": "纵版射击",
+      "genre": "射击",
+      "subgenre": "纵版射击",
       "publisher": "Capcom / 8ing / Raizing",
       "tags": [
         "CPS2",
@@ -44,7 +46,8 @@
     },
     {
       "name": "19XX - 命运否决战 (951207 USA)",
-      "genre": "纵版射击",
+      "genre": "射击",
+      "subgenre": "纵版射击",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -64,7 +67,8 @@
     },
     {
       "name": "三个奇迹 (wonder 3 910520 etc)",
-      "genre": "街机",
+      "genre": "合集",
+      "subgenre": "游戏合集",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -83,7 +87,8 @@
     },
     {
       "name": "机甲勇士 (941024 Europe)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -103,7 +108,8 @@
     },
     {
       "name": "异形对铁血战士 (940520 Euro)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -123,7 +129,8 @@
     },
     {
       "name": "战斗回路 (970319 Euro)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -143,7 +150,8 @@
     },
     {
       "name": "名将 (911202 other country)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -162,7 +170,8 @@
     },
     {
       "name": "雌虎战机 (U.S. navy 901012 etc)",
-      "genre": "横版射击",
+      "genre": "射击",
+      "subgenre": "横版射击",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -201,7 +210,8 @@
     },
     {
       "name": "Frog Feast (CPS-1)",
-      "genre": "其他",
+      "genre": "动作",
+      "subgenre": "敏捷动作",
       "publisher": "Rastersoft (Homebrew)",
       "tags": [
         "CPS1"
@@ -221,6 +231,7 @@
     {
       "name": "卡普空运动俱乐部 (971017 Euro)",
       "genre": "体育",
+      "subgenre": "综合运动",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -240,7 +251,8 @@
     },
     {
       "name": "冒险问答 卡普空世界 2 (920611 Japan)",
-      "genre": "益智",
+      "genre": "休闲",
+      "subgenre": "问答",
       "publisher": "Capcom",
       "tags": [
         "CPS1",
@@ -262,6 +274,7 @@
     {
       "name": "机甲勇士 - 全金属狂潮 (950424 Euro)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -281,7 +294,8 @@
     },
     {
       "name": "龙与地下城 - 暗黑秘影 (960619 Euro)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -301,7 +315,8 @@
     },
     {
       "name": "龙与地下城 - 毁灭之塔 (940412 Euro)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -321,7 +336,8 @@
     },
     {
       "name": "迪玛乎 (000121 Euro)",
-      "genre": "纵版射击",
+      "genre": "射击",
+      "subgenre": "纵版射击",
       "publisher": "8ing / Raizing / Capcom",
       "tags": [
         "CPS2",
@@ -341,7 +357,8 @@
     },
     {
       "name": "恐龙新世纪 (930201 etc)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -361,6 +378,7 @@
     {
       "name": "恶魔战士 - 午夜斗士 (940705 Euro)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -380,7 +398,8 @@
     },
     {
       "name": "王朝战争 (US set 1)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -399,7 +418,8 @@
     },
     {
       "name": "环保战机 (931203 etc)",
-      "genre": "横版射击",
+      "genre": "射击",
+      "subgenre": "横版射击",
       "publisher": "Capcom",
       "tags": [
         "CPS2"
@@ -418,7 +438,8 @@
     },
     {
       "name": "快打旋风 (World, set 1)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS1",
@@ -438,7 +459,8 @@
     },
     {
       "name": "失落的世界 (World)",
-      "genre": "横版射击",
+      "genre": "射击",
+      "subgenre": "横版射击",
       "publisher": "Capcom",
       "tags": [
         "CPS1",
@@ -458,7 +480,8 @@
     },
     {
       "name": "大魔界村 (World)",
-      "genre": "平台动作",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "publisher": "Capcom",
       "tags": [
         "CPS1",
@@ -478,7 +501,8 @@
     },
     {
       "name": "雷鸟之翼 (990222 USA)",
-      "genre": "纵版射击",
+      "genre": "射击",
+      "subgenre": "纵版射击",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -499,6 +523,7 @@
     {
       "name": "终极街头霸王 II - 周年纪念版 (040202 USA)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -519,6 +544,7 @@
     {
       "name": "乔乔的奇妙冒险 (USA 990128)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS3",
@@ -539,6 +565,7 @@
     {
       "name": "乔乔的奇妙冒险 - 未来遗产 (Japan 990927)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS3",
@@ -558,7 +585,8 @@
     },
     {
       "name": "圆桌骑士 (911127 etc)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -577,7 +605,8 @@
     },
     {
       "name": "龙王战士 (910805 etc)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -596,7 +625,8 @@
     },
     {
       "name": "肌肉爆弹二重奏 - 最终之战 (931206 etc)",
-      "genre": "格斗",
+      "genre": "体育",
+      "subgenre": "摔角",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -615,7 +645,8 @@
     },
     {
       "name": "洛克人 - 力量之战 (951006 USA)",
-      "genre": "格斗",
+      "genre": "动作",
+      "subgenre": "对战动作",
       "publisher": "Capcom",
       "tags": [
         "CPS1",
@@ -635,7 +666,8 @@
     },
     {
       "name": "洛克人 2 - 力量对决 (960708 USA)",
-      "genre": "格斗",
+      "genre": "动作",
+      "subgenre": "对战动作",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -655,7 +687,8 @@
     },
     {
       "name": "佣兵 (900302 etc)",
-      "genre": "纵版射击",
+      "genre": "射击",
+      "subgenre": "俯视射击",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -674,7 +707,8 @@
     },
     {
       "name": "火星矩阵 (000412 USA)",
-      "genre": "纵版射击",
+      "genre": "射击",
+      "subgenre": "纵版射击",
       "publisher": "Capcom / Takumi",
       "tags": [
         "CPS2",
@@ -715,6 +749,7 @@
     {
       "name": "漫威超级英雄 (951024 Euro)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -735,6 +770,7 @@
     {
       "name": "漫威超级英雄对街头霸王 (970625 Euro)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -754,7 +790,8 @@
     },
     {
       "name": "魔法剑 - 英雄的幻想 (25.07.1990 other country)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -773,7 +810,8 @@
     },
     {
       "name": "双麒儿 (chiki chiki boys 900619 etc)",
-      "genre": "平台动作",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -793,6 +831,7 @@
     {
       "name": "漫威对卡普空 - 超级英雄的冲突 (980123 Euro)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -812,7 +851,8 @@
     },
     {
       "name": "梦幻冒险 (90 11 30 etc)",
-      "genre": "平台动作",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -832,6 +872,7 @@
     {
       "name": "恶魔战士 - 恶魔的复仇 (950316 Euro)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -872,6 +913,7 @@
     {
       "name": "超级口袋战士 (970904 Japan)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -895,7 +937,8 @@
     },
     {
       "name": "核心齿轮 - 战略变异装甲 (941024 Japan)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -939,7 +982,8 @@
     },
     {
       "name": "能源之岚 (010117 USA)",
-      "genre": "横版射击",
+      "genre": "射击",
+      "subgenre": "横版射击",
       "publisher": "Capcom / Cave",
       "tags": [
         "CPS2",
@@ -959,7 +1003,8 @@
     },
     {
       "name": "惩罚者 (930422 etc)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -998,7 +1043,8 @@
     },
     {
       "name": "龙之迷题 (capcom quiz game 920701 USA)",
-      "genre": "街机",
+      "genre": "休闲",
+      "subgenre": "问答",
       "publisher": "Capcom",
       "tags": [
         "CPS1",
@@ -1018,7 +1064,8 @@
     },
     {
       "name": "真实之梦问答 - 虹色町的奇迹 (nanairo dreams 960826 Japan)",
-      "genre": "街机",
+      "genre": "休闲",
+      "subgenre": "问答",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -1039,6 +1086,7 @@
     {
       "name": "赤色大地 (Euro 961121)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS3",
@@ -1058,7 +1106,8 @@
     },
     {
       "name": "毁坏之环 - 摔角霸王 II (940902 Euro)",
-      "genre": "格斗",
+      "genre": "体育",
+      "subgenre": "摔角",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -1078,7 +1127,8 @@
     },
     {
       "name": "洛克人 2 - 力量对决 (960708 Japan)",
-      "genre": "格斗",
+      "genre": "动作",
+      "subgenre": "对战动作",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -1103,6 +1153,7 @@
     {
       "name": "街头霸王 II - 天下斗士 (910522 etc)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS1",
@@ -1123,6 +1174,7 @@
     {
       "name": "街头霸王 II - 四大天王 (street fighter 2' 920513 etc)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -1142,6 +1194,7 @@
     {
       "name": "街头霸王 II - 战斗宣言 (street fighter 2' T 921209 ETC)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -1161,6 +1214,7 @@
     {
       "name": "少年街霸 - 斗士之梦 (950727 Euro)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -1181,6 +1235,7 @@
     {
       "name": "少年街霸 2 (960229 Euro)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -1201,6 +1256,7 @@
     {
       "name": "少年街霸 3 (980904 Euro)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -1221,6 +1277,7 @@
     {
       "name": "街头霸王 III - 新的时代 (USA 970204)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS3",
@@ -1241,6 +1298,7 @@
     {
       "name": "街头霸王 III 二度冲击 - 巨型攻击 (USA 970930)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS3",
@@ -1261,6 +1319,7 @@
     {
       "name": "街头霸王 III 三次攻击 - 未来战斗 (Euro 990608)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS3",
@@ -1281,6 +1340,7 @@
     {
       "name": "Street Fighter Zero (CPS Changer, 951020 Japan)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS1",
@@ -1301,6 +1361,7 @@
     {
       "name": "超级口袋战士 (970904 USA)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -1320,7 +1381,8 @@
     },
     {
       "name": "摔角霸王 (Slam Masters 930713 etc)",
-      "genre": "格斗",
+      "genre": "体育",
+      "subgenre": "摔角",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -1339,7 +1401,8 @@
     },
     {
       "name": "超级肌肉爆弹 - 劲爆国际 (940831 Japan)",
-      "genre": "格斗",
+      "genre": "体育",
+      "subgenre": "摔角",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -1384,6 +1447,7 @@
     {
       "name": "超级街头霸王 II - 新的挑战者 (super street fighter 2 930911 etc)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2"
@@ -1403,6 +1467,7 @@
     {
       "name": "超级街头霸王 II 加速版 (super street fighter 2 X 940223 etc)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2"
@@ -1421,7 +1486,8 @@
     },
     {
       "name": "出击飞龙 (US set 1)",
-      "genre": "平台动作",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -1440,7 +1506,8 @@
     },
     {
       "name": "维和部队 (US)",
-      "genre": "横版射击",
+      "genre": "射击",
+      "subgenre": "横版射击",
       "publisher": "Daipro / Capcom",
       "tags": [
         "CPS1"
@@ -1459,7 +1526,8 @@
     },
     {
       "name": "威虎战机 - 雷暴行动 (920714 etc)",
-      "genre": "纵版射击",
+      "genre": "射击",
+      "subgenre": "纵版射击",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -1479,6 +1547,7 @@
     {
       "name": "恶魔猎人 2 - 恶魔的复仇 (970929 Japan)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -1499,6 +1568,7 @@
     {
       "name": "恶魔救世主 - 吸血鬼贵族 (970519 Euro)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -1519,6 +1589,7 @@
     {
       "name": "恶魔救世主 2 - 吸血鬼贵族 (970913 Japan)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -1538,7 +1609,8 @@
     },
     {
       "name": "威洛之旅 (US)",
-      "genre": "平台动作",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -1557,7 +1629,8 @@
     },
     {
       "name": "三国志 II (921031 etc)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -1577,6 +1650,7 @@
     {
       "name": "X 战警 - 磁场原子人 (950105 Euro)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -1600,6 +1674,7 @@
     {
       "name": "X 战警对街头霸王 (961004 Euro)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -1619,7 +1694,7 @@
     },
     {
       "name": "加油! 马林君 (Marine 2K0411 JPN)",
-      "genre": "横版射击",
+      "genre": "休闲",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -1638,7 +1713,8 @@
     },
     {
       "name": "雀国志 - 覇王的采牌 (990527 Japan)",
-      "genre": "街机",
+      "genre": "棋牌",
+      "subgenre": "麻将",
       "publisher": "Mitchell",
       "tags": [
         "CPS2",
@@ -1658,7 +1734,8 @@
     },
     {
       "name": "殿样之野望 2 全国版问答 (tonosama 2 950123 Japan)",
-      "genre": "街机",
+      "genre": "休闲",
+      "subgenre": "问答",
       "publisher": "Capcom",
       "tags": [
         "CPS1",
@@ -1679,6 +1756,7 @@
     {
       "name": "少年街霸 2 Alpha (960826 Asia)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",

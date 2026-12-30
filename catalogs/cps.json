@@ -1,6 +1,6 @@
 {
   "source": "https://archive.org/details/fba2012_cps123neogeo",
-  "updated_at": "2026-10-27",
+  "updated_at": "2026-12-30",
   "core": "fbalpha2012",
   "romset": "FBA 0.2.97.29",
   "source_ref": "77167cea72e808384c136c8c163a6b4975ce7a84",
@@ -9,7 +9,8 @@
   "games": [
     {
       "name": "1941 - Counter Attack (900227 World)",
-      "genre": "纵版射击",
+      "genre": "射击",
+      "subgenre": "纵版射击",
       "publisher": "Capcom",
       "tags": [
         "CPS1",
@@ -29,7 +30,8 @@
     },
     {
       "name": "1944 - the loop master (000620 USA)",
-      "genre": "纵版射击",
+      "genre": "射击",
+      "subgenre": "纵版射击",
       "publisher": "Capcom / 8ing / Raizing",
       "tags": [
         "CPS2",
@@ -49,7 +51,8 @@
     },
     {
       "name": "19XX - the war against destiny (951207 USA)",
-      "genre": "纵版射击",
+      "genre": "射击",
+      "subgenre": "纵版射击",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -69,7 +72,8 @@
     },
     {
       "name": "Three Wonders (wonder 3 910520 etc)",
-      "genre": "街机",
+      "genre": "合集",
+      "subgenre": "游戏合集",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -88,7 +92,8 @@
     },
     {
       "name": "Armored Warriors (941024 Europe)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -108,7 +113,8 @@
     },
     {
       "name": "Alien vs Predator (940520 Euro)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -128,7 +134,8 @@
     },
     {
       "name": "Battle Circuit (970319 Euro)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -148,7 +155,8 @@
     },
     {
       "name": "Captain Commando (911202 other country)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -167,7 +175,8 @@
     },
     {
       "name": "Carrier Air Wing (U.S. navy 901012 etc)",
-      "genre": "横版射击",
+      "genre": "射击",
+      "subgenre": "横版射击",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -206,7 +215,8 @@
     },
     {
       "name": "Frog Feast (CPS-1)",
-      "genre": "其他",
+      "genre": "动作",
+      "subgenre": "敏捷动作",
       "publisher": "Rastersoft (Homebrew)",
       "tags": [
         "CPS1"
@@ -226,6 +236,7 @@
     {
       "name": "Capcom Sports Club (971017 Euro)",
       "genre": "体育",
+      "subgenre": "综合运动",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -245,7 +256,8 @@
     },
     {
       "name": "Capcom World 2 (920611 Japan)",
-      "genre": "益智",
+      "genre": "休闲",
+      "subgenre": "问答",
       "publisher": "Capcom",
       "tags": [
         "CPS1",
@@ -267,6 +279,7 @@
     {
       "name": "Cyberbots - fullmetal madness (950424 Euro)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -286,7 +299,8 @@
     },
     {
       "name": "Dungeons & Dragons - shadow over mystara (960619 Euro)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -306,7 +320,8 @@
     },
     {
       "name": "Dungeons & Dragons - tower of doom (940412 Euro)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -326,7 +341,8 @@
     },
     {
       "name": "Dimahoo (000121 Euro)",
-      "genre": "纵版射击",
+      "genre": "射击",
+      "subgenre": "纵版射击",
       "publisher": "8ing / Raizing / Capcom",
       "tags": [
         "CPS2",
@@ -346,7 +362,8 @@
     },
     {
       "name": "Cadillacs & Dinosaurs (930201 etc)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -366,6 +383,7 @@
     {
       "name": "Darkstalkers - the night warriors (940705 Euro)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -385,7 +403,8 @@
     },
     {
       "name": "Dynasty Wars (US set 1)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -404,7 +423,8 @@
     },
     {
       "name": "Eco Fighters (931203 etc)",
-      "genre": "横版射击",
+      "genre": "射击",
+      "subgenre": "横版射击",
       "publisher": "Capcom",
       "tags": [
         "CPS2"
@@ -423,7 +443,8 @@
     },
     {
       "name": "Final Fight (World, set 1)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS1",
@@ -443,7 +464,8 @@
     },
     {
       "name": "Forgotten Worlds (World)",
-      "genre": "横版射击",
+      "genre": "射击",
+      "subgenre": "横版射击",
       "publisher": "Capcom",
       "tags": [
         "CPS1",
@@ -463,7 +485,8 @@
     },
     {
       "name": "Ghouls'n Ghosts (World)",
-      "genre": "平台动作",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "publisher": "Capcom",
       "tags": [
         "CPS1",
@@ -483,7 +506,8 @@
     },
     {
       "name": "Giga Wing (990222 USA)",
-      "genre": "纵版射击",
+      "genre": "射击",
+      "subgenre": "纵版射击",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -504,6 +528,7 @@
     {
       "name": "Hyper Street Fighter 2: The Anniversary Edition (040202 USA)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -524,6 +549,7 @@
     {
       "name": "JoJo's Venture / JoJo no Kimyou na Bouken (USA 990128)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS3",
@@ -544,6 +570,7 @@
     {
       "name": "JoJo's Bizarre Adventure: Heritage for the Future / JoJo no Kimyou na Bouken: Mirai e no Isan (Japan 990927)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS3",
@@ -563,7 +590,8 @@
     },
     {
       "name": "Knights of the Round (911127 etc)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -582,7 +610,8 @@
     },
     {
       "name": "The King of Dragons (910805 etc)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -601,7 +630,8 @@
     },
     {
       "name": "Muscle Bomber Duo - ultimate team battle (931206 etc)",
-      "genre": "格斗",
+      "genre": "体育",
+      "subgenre": "摔角",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -620,7 +650,8 @@
     },
     {
       "name": "Mega Man - the power battle (951006 USA)",
-      "genre": "格斗",
+      "genre": "动作",
+      "subgenre": "对战动作",
       "publisher": "Capcom",
       "tags": [
         "CPS1",
@@ -640,7 +671,8 @@
     },
     {
       "name": "Mega Man 2 - the power fighters (960708 USA)",
-      "genre": "格斗",
+      "genre": "动作",
+      "subgenre": "对战动作",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -660,7 +692,8 @@
     },
     {
       "name": "Mercs (900302 etc)",
-      "genre": "纵版射击",
+      "genre": "射击",
+      "subgenre": "俯视射击",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -679,7 +712,8 @@
     },
     {
       "name": "Mars Matrix (000412 USA)",
-      "genre": "纵版射击",
+      "genre": "射击",
+      "subgenre": "纵版射击",
       "publisher": "Capcom / Takumi",
       "tags": [
         "CPS2",
@@ -720,6 +754,7 @@
     {
       "name": "Marvel Super Heroes (951024 Euro)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -740,6 +775,7 @@
     {
       "name": "Marvel Super Heroes vs Street Fighter (970625 Euro)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -759,7 +795,8 @@
     },
     {
       "name": "Magic Sword - heroic fantasy (25.07.1990 other country)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -778,7 +815,8 @@
     },
     {
       "name": "Mega Twins (chiki chiki boys 900619 etc)",
-      "genre": "平台动作",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -798,6 +836,7 @@
     {
       "name": "Marvel vs Capcom - clash of super heroes (980123 Euro)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -817,7 +856,8 @@
     },
     {
       "name": "Nemo (90 11 30 etc)",
-      "genre": "平台动作",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -837,6 +877,7 @@
     {
       "name": "Night Warriors - darkstalkers' revenge (950316 Euro)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -877,6 +918,7 @@
     {
       "name": "Pocket Fighter (970904 Japan)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -900,7 +942,8 @@
     },
     {
       "name": "Powered Gear - strategic variant armor equipment (941024 Japan)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -944,7 +987,8 @@
     },
     {
       "name": "Progear (010117 USA)",
-      "genre": "横版射击",
+      "genre": "射击",
+      "subgenre": "横版射击",
       "publisher": "Capcom / Cave",
       "tags": [
         "CPS2",
@@ -964,7 +1008,8 @@
     },
     {
       "name": "The Punisher (930422 etc)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -1003,7 +1048,8 @@
     },
     {
       "name": "Quiz & Dragons (capcom quiz game 920701 USA)",
-      "genre": "街机",
+      "genre": "休闲",
+      "subgenre": "问答",
       "publisher": "Capcom",
       "tags": [
         "CPS1",
@@ -1023,7 +1069,8 @@
     },
     {
       "name": "Quiz Nanairo Dreams - nijiirochou no kiseki (nanairo dreams 960826 Japan)",
-      "genre": "街机",
+      "genre": "休闲",
+      "subgenre": "问答",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -1044,6 +1091,7 @@
     {
       "name": "Red Earth / War-Zard (Euro 961121)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS3",
@@ -1063,7 +1111,8 @@
     },
     {
       "name": "Ring of Destruction - slammasters II (940902 Euro)",
-      "genre": "格斗",
+      "genre": "体育",
+      "subgenre": "摔角",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -1083,7 +1132,8 @@
     },
     {
       "name": "Rockman 2 - the power fighters (960708 Japan)",
-      "genre": "格斗",
+      "genre": "动作",
+      "subgenre": "对战动作",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -1108,6 +1158,7 @@
     {
       "name": "Street Fighter II - The World Warrior (910522 etc)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS1",
@@ -1128,6 +1179,7 @@
     {
       "name": "Street Fighter II' - Champion Edition (street fighter 2' 920513 etc)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -1147,6 +1199,7 @@
     {
       "name": "Street Fighter II' - Hyper Fighting (street fighter 2' T 921209 ETC)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -1166,6 +1219,7 @@
     {
       "name": "Street Fighter Alpha - warriors' dreams (950727 Euro)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -1186,6 +1240,7 @@
     {
       "name": "Street Fighter Alpha 2 (960229 Euro)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -1206,6 +1261,7 @@
     {
       "name": "Street Fighter Alpha 3 (980904 Euro)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -1226,6 +1282,7 @@
     {
       "name": "Street Fighter III: New Generation (USA 970204)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS3",
@@ -1246,6 +1303,7 @@
     {
       "name": "Street Fighter III 2nd Impact: Giant Attack (USA 970930)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS3",
@@ -1266,6 +1324,7 @@
     {
       "name": "Street Fighter III 3rd Strike: Fight for the Future (Euro 990608)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS3",
@@ -1286,6 +1345,7 @@
     {
       "name": "Street Fighter Zero (CPS Changer, 951020 Japan)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS1",
@@ -1306,6 +1366,7 @@
     {
       "name": "Super Gem Fighter Mini Mix (970904 USA)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -1325,7 +1386,8 @@
     },
     {
       "name": "Saturday Night Slam Masters (Slam Masters 930713 etc)",
-      "genre": "格斗",
+      "genre": "体育",
+      "subgenre": "摔角",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -1344,7 +1406,8 @@
     },
     {
       "name": "Super Muscle Bomber - the international blowout (940831 Japan)",
-      "genre": "格斗",
+      "genre": "体育",
+      "subgenre": "摔角",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -1389,6 +1452,7 @@
     {
       "name": "Super Street Fighter II - the new challengers (super street fighter 2 930911 etc)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2"
@@ -1408,6 +1472,7 @@
     {
       "name": "Super Street Fighter II Turbo (super street fighter 2 X 940223 etc)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2"
@@ -1426,7 +1491,8 @@
     },
     {
       "name": "Strider (US set 1)",
-      "genre": "平台动作",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -1445,7 +1511,8 @@
     },
     {
       "name": "U.N. Squadron (US)",
-      "genre": "横版射击",
+      "genre": "射击",
+      "subgenre": "横版射击",
       "publisher": "Daipro / Capcom",
       "tags": [
         "CPS1"
@@ -1464,7 +1531,8 @@
     },
     {
       "name": "Varth - operation thunderstorm (920714 etc)",
-      "genre": "纵版射击",
+      "genre": "射击",
+      "subgenre": "纵版射击",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -1484,6 +1552,7 @@
     {
       "name": "Vampire Hunter 2 - darkstalkers revenge (970929 Japan)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -1504,6 +1573,7 @@
     {
       "name": "Vampire Savior - the lord of vampire (970519 Euro)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -1524,6 +1594,7 @@
     {
       "name": "Vampire Savior 2 - the lord of vampire (970913 Japan)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -1543,7 +1614,8 @@
     },
     {
       "name": "Willow (US)",
-      "genre": "平台动作",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -1562,7 +1634,8 @@
     },
     {
       "name": "Warriors of Fate (921031 etc)",
-      "genre": "动作过关",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "publisher": "Capcom",
       "tags": [
         "CPS1"
@@ -1582,6 +1655,7 @@
     {
       "name": "X-Men - children of the atom (950105 Euro)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
@@ -1605,6 +1679,7 @@
     {
       "name": "X-Men vs Street Fighter (961004 Euro)",
       "genre": "格斗",
+      "subgenre": "对战格斗",
       "publisher": "Capcom",
       "tags": [
         "CPS2",
